@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Pet Simulator 1 Script GUI",
+  "description": "A web-based graphical user interface designed to simulate script actions for Pet Simulator 1. This application provides a themed, interactive dashboard with buttons that log simulated actions to a console, offering a visual representation of a game utility.",
+  "requestFramePermissions": []
+}
